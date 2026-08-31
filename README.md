@@ -134,7 +134,6 @@ Restart, then log in as a domain user (e.g. `venomans\jsmith`) to confirm the do
 
 ### VM & Network Setup
 
-![VM Setup](screenshots/01-vm-setup-1.png)
 ![VM Setup](screenshots/01-vm-setup-2.png)
 ![VM Setup](screenshots/01-vm-setup-3.png)
 ![VM Setup](screenshots/01-vm-setup-4.png)
